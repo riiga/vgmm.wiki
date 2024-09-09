@@ -2,12 +2,12 @@
 
 ## Initial version
 - [x] Input file name
-- [ ] Output file name
-- [ ] Draw a solid color plate
-- [ ] Draw a border on the plate
+- [x] Output file name
+- [x] Draw a solid color plate
+- [x] Draw a border on the plate
 - [ ] Draw text inside the plate
-- [ ] Output SVG file
-- [ ] SVG file renders in Inkscape or other program
+- [x] Output SVG file
+- [x] SVG file renders in Inkscape or other program
 
 ## Upcoming features
 - [ ] Parsing of colors
