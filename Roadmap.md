@@ -1,7 +1,7 @@
 # Development Roadmap
 
 ## Initial version
-- [ ] Input file name
+- [x] Input file name
 - [ ] Output file name
 - [ ] Draw a solid color plate
 - [ ] Draw a border on the plate
